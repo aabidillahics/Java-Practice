@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+    function confirmDeleteData(){
+        let flag =confirm('Are you sure about this?')
+    if (flag){
+        document.querySelector("h1").outerHTML='<h1 style="color: green;"> Record Deletion Sucessfully</h1>';
+         document.querySelector ("p").outerHTML =' <p style ="color:blue"> You Presses OK</p>'
+    }
+    else:
+        document.querySelector("h1").outerHTML='<h1 style="color: red;"> Record Deletion Sucessfully</h1>';
+         document.querySelector ("p").outerHTML =' <p style ="color:blue"> You Presses Cancel</p>'
+
+    }
+    </script>
+   
+</head>
+<body>
+    <p> Inner html </p>
+    <button onclick="confirmDeleteData"> Delete </button>
+    <h1> Inner h1</h1>
+</body>
+</html>

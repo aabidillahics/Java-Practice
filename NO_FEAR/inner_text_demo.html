@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>
+
+    </h1>
+    <p>
+
+    </p>
+    <button onclick="confirmDeleteData()"> Delete Data</button>
+    <script>
+        function confirmDeleteData() {
+            let flag = confirm("are you sure?")
+            if (flag) {
+                document.querySelector("h1").innerText = "Data is <i>deleted</i> Sucessfully";
+                document.querySelector("p").innerText = "Your have <i>Clicked </i>oK : color: Red";
+            }
+            else {
+                document.querySelector("h1").innerText = "Data is deletion Cancelled";
+                document.querySelector("p").innerText = "Your have Clicked Cancelled";
+            }
+        }
+        <!-- Do not forget to put parameter-->
+    </script>
+</body>
+
+</html>

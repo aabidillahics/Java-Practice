@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<p> class="c1" > This is paragraph one</p>
+ <h2> class="c1" > This is Heading 2</h2>
+ <div class="c1"> this is div</div>
+ <p> This is another paragraph</p>
+ <div> This is another Div</div>
+ <script>
+    let elementArr= document.getElementsByClassName("c1");
+    document.write('<ul>')
+    for(let i=0; i<elementArr.length;i++){
+        document.write(`<li> ${elementArr[i].innerText}</li>`)
+
+    }
+    document.write(`</ul>`)
+    <!-- innerText mai cheezay render nhi hoote-->
+ </script>
+
+    
+</body>
+</html>

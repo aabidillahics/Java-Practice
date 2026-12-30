@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function validateAge(){
+            let ageStr=document.getElementById("age field").value;
+            console.log("Data Type of ageStr: ", typeof(ageStr))
+            if(ageStr<18)
+               document.getElementById("errorMessage").innerText="Age mustbe>= 18"
+            else
+                document.getElementById("info").innerHTML="You are eligible for voteing"
+            }
+
+        }
+    </script>
+</head>
+<body>
+    <h2 id="errormessage"> </h2>
+    <h2 id="info"> </h2>
+ 
+    <div> 
+        <label> Enter your age</label>
+        <input id="age field" type="number" min="18" max="60" required>
+    <div>
+        <button onclick="validateAge()"> Submit</button>
+    </div>    
+        
+   <div>
+    <h3 id="result"> </h3>
+</body>
+</html>
