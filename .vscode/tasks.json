@@ -1,0 +1,17 @@
+
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Upload Java to GitHub",
+            "type": "shell",
+            "command": "git add . && git commit -m 'Java practice update' || true; git push",
+            "options": {
+                "cwd": "/Users/aabidillahi/Downloads/Java_VS"
+            },
+            "problemMatcher": []
+        }
+    ]
+}
+
+
